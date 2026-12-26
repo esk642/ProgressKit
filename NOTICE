@@ -1,0 +1,10 @@
+progresskit
+Copyright 2026 kor127
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+progresskit is not copied from any third-party code. The layout of BarRow imitates the
+output format of tqdm; it does not use tqdm's code.
+
+Runtime dependency, installed separately and not included here:
+- wcwidth (MIT)

@@ -1,0 +1,4 @@
+include README.md README.ko.md CHANGELOG.md API.md API.ko.md NOTICE
+recursive-include examples *.py
+recursive-include tests *.py
+recursive-include src/progresskit py.typed
