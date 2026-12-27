@@ -29,6 +29,8 @@ with pgk.track(files, label="변환", unit="file") as items:
         convert(path)
 ```
 
+![반복문 하나의 진행](images/convert.gif)
+
 | 인자 | 뜻 |
 |---|---|
 | `iterable` | 아직 처리하지 않은 항목들입니다. |
@@ -260,6 +262,8 @@ with task.scope():
 읽기:  60%|████████████        | 1.20G/2.00G [3초 지남, 2초 남음, 400MB/s]
 ```
 
+![BarRow 세 줄](images/pipeline.gif)
+
 #### `SummaryRow(*, columns=None)`
 
 실행 전체의 작업 수입니다. `completed`, `active`, `failed`, `interrupted`, `deferred`, `reused`, `status`가 있습니다.
@@ -370,6 +374,8 @@ def work(reporter):
 child = multiprocessing.get_context("spawn").Process(
     target=work, args=(view.sender("first", task_ids=["first"]),))
 ```
+
+![자식 프로세스 셋을 한 화면에](images/workers.gif)
 
 | `Reporter`의 메서드 | 뜻 |
 |---|---|

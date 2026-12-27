@@ -17,6 +17,8 @@ with pgk.track(files, label="convert", unit="file") as items:
         convert(path)
 ```
 
+![One line of progress for a loop](https://raw.githubusercontent.com/esk642/ProgressKit/main/images/convert.gif)
+
 ## Features
 
 - One-line progress for any iterable. Generators of unknown length are not read ahead.
@@ -52,9 +54,7 @@ with pgk.Progress(tasks=[pgk.TaskSpec(row.task_id, total=size, unit="B") for row
     # call view.task(name).complete() where each stage really ends
 ```
 
-```text
-read:  60%|████████████        | 1.20G/2.00G [3s, 2s left, 400MB/s]
-```
+![Three stages of a pipeline](https://raw.githubusercontent.com/esk642/ProgressKit/main/images/pipeline.gif)
 
 `BarRow(name, language="ko")` writes the times in Korean.
 

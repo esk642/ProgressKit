@@ -29,6 +29,8 @@ with pgk.track(files, label="convert", unit="file") as items:
         convert(path)
 ```
 
+![One line of progress for a loop](images/convert.gif)
+
 | Parameter | Meaning |
 |---|---|
 | `iterable` | The items still to be processed. |
@@ -261,9 +263,7 @@ One task. `columns` selects and orders the parts: `label`, `ordinal`, `phase`, `
 
 One task as a bar shaped like tqdm's. `language` is `"en"` or `"ko"`. Sizes use steps of 1000.
 
-```text
-Read:  60%|████████████        | 1.20G/2.00G [3s, 2s left, 400MB/s]
-```
+![Three BarRow lines](images/pipeline.gif)
 
 #### `SummaryRow(*, columns=None)`
 
@@ -378,6 +378,8 @@ def work(reporter):
 child = multiprocessing.get_context("spawn").Process(
     target=work, args=(view.sender("first", task_ids=["first"]),))
 ```
+
+![Three child processes on one display](images/workers.gif)
 
 | `Reporter` method | Meaning |
 |---|---|

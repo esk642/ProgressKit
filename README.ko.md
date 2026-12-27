@@ -16,6 +16,8 @@ with pgk.track(files, label="convert", unit="file") as items:
         convert(path)
 ```
 
+![반복문 하나의 진행](images/convert.gif)
+
 ## 기능
 
 - 어떤 반복이든 한 줄로 진행을 보여줍니다. 길이를 모르는 generator를 미리 읽지 않습니다.
@@ -50,9 +52,7 @@ with pgk.Progress(tasks=[pgk.TaskSpec(row.task_id, total=size, unit="B") for row
     # 각 단계가 실제로 끝나는 곳에서 view.task(name).complete()를 부릅니다
 ```
 
-```text
-read:  60%|████████████        | 1.20G/2.00G [3s, 2s left, 400MB/s]
-```
+![파이프라인의 세 단계](images/pipeline.gif)
 
 `BarRow(name, language="ko")`는 시간을 한국어로 적습니다.
 
