@@ -97,6 +97,14 @@ pip install -e ".[dev]"
 python -m pytest
 ```
 
+The GIFs are recordings of the demos in [images/](https://github.com/esk642/ProgressKit/tree/main/images/). If you change the display,
+record them again with your version. This writes `images/pipeline.gif`:
+
+```bash
+pip install -e . pyte pillow
+python images/record.py images/pipeline.py
+```
+
 ## License
 
 [Apache-2.0](https://github.com/esk642/ProgressKit/blob/main/LICENSE). See [NOTICE](https://github.com/esk642/ProgressKit/blob/main/NOTICE).

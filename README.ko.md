@@ -94,6 +94,14 @@ pip install -e ".[dev]"
 python -m pytest
 ```
 
+문서의 GIF는 [images/](images/)의 예제를 실행해 기록한 것입니다. 화면을 고쳤으면 고친 버전으로 다시 만들 수 있습니다. 아래는
+`images/pipeline.gif`를 만듭니다.
+
+```bash
+pip install -e . pyte pillow
+python images/record.py images/pipeline.py
+```
+
 ## 라이선스
 
 [Apache-2.0](LICENSE). [NOTICE](NOTICE)를 함께 보세요.
